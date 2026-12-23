@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTA VI — Leonida Chronicle</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Прелоадер -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <span class="preloader-logo">VI</span>
+            <div class="preloader-line"></div>
+        </div>
+    </div>
+
+    <!-- Полоса прогресса скролла -->
+    <div id="scrollProgress"></div>
+
+    <!-- Навигация -->
+    <header class="navbar" id="navbar">
+        <a href="#top" class="brand">Bobur <span>VI</span></a>
+        <nav class="nav-links">
+            <a href="#overview" data-i18n="nav_overview">Обзор</a>
+            <a href="#story" data-i18n="nav_story">История</a>
+            <a href="#regions" data-i18n="nav_regions">Регионы</a>
+            <a href="#atmosphere" data-i18n="nav_atmosphere">Атмосфера</a>
+            <a href="#timeline" data-i18n="nav_timeline">Хронология</a>
+        </nav>
+        <button id="langToggle" class="lang-btn">EN</button>
+    </header>
+
+    <!-- Главный экран (Hero) -->
+    <section id="top" class="hero">
+        <div class="hero-bg" id="heroBg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content" id="heroContent">
+            <p class="eyebrow reveal" data-i18n="hero_eyebrow">Штат Леонида · Grand Theft Auto</p>
+            <h1 class="hero-title reveal" data-i18n="hero_title">
+                Золотой закат<br>новой эры
+            </h1>
+            <p class="hero-lead reveal" data-i18n="hero_lead">
+                Тропический зной, бесконечные шоссе над океаном и самый живой открытый мир, созданный с вниманием к
+                каждой детали.
+            </p>
+            <div class="hero-cta reveal">
+                <a href="#overview" class="btn-solid" data-i18n="hero_btn_start">Начать путешествие</a>
+                <a href="#regions" class="btn-outline" data-i18n="hero_btn_map">Изучить штат</a>
+            </div>
+        </div>
+        <div class="scroll-hint">
+            <span data-i18n="scroll_down">Листайте вниз</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Вводный блок и счётчики -->
+    <section id="overview" class="section section-light">
+        <div class="container">
+            <div class="split-intro">
+                <div class="reveal">
+                    <p class="section-label" data-i18n="overview_label">01 / Масштаб</p>
+                    <h2 class="section-heading" data-i18n="overview_title">Больше, чем просто город</h2>
+                </div>
+                <p class="intro-text reveal" data-i18n="overview_text">
+                    Штат Леонида объединяет шумные проспекты Вайс-Сити, тихие мангровые заводи, прибрежные городки и
+                    длинные мосты, уходящие прямо в горизонт Атлантики.
+                </p>
+            </div>
+
+            <div class="stats-row">
+                <div class="stat-item reveal">
+                    <span class="stat-number" data-target="6">0</span>
+                    <span class="stat-caption" data-i18n="stat_1">Крупных регионов</span>
+                </div>
+                <div class="stat-item reveal">
+                    <span class="stat-number" data-target="2">0</span>
+                    <span class="stat-caption" data-i18n="stat_2">Главных героя</span>
+                </div>
+                <div class="stat-item reveal">
+                    <span class="stat-number" data-target="24">0</span>
+                    <span class="stat-caption" data-i18n="stat_3">Часа живой смены погоды</span>
+                </div>
+                <div class="stat-item reveal">
+                    <span class="stat-number" data-target="100">0</span>
+                    <span class="stat-caption" data-i18n="stat_4">Деталей на каждом квартале</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- История / Персонажи -->
+    <section id="story" class="section section-sand">
+        <div class="container">
+            <div class="section-header-center reveal">
+                <p class="section-label" data-i18n="story_label">02 / Персонажи</p>
+                <h2 class="section-heading" data-i18n="story_title">Две судьбы под одним солнцем</h2>
+            </div>
+
+            <div class="characters-grid">
+                <article class="char-card tilt-card reveal">
+                    <div class="char-visual visual-lucia">
+                        <span class="char-index">01</span>
+                    </div>
+                    <div class="char-body">
+                        <h3>Lucia</h3>
+                        <p class="char-role" data-i18n="lucia_role">Характер · Решимость</p>
+                        <p data-i18n="lucia_desc">
+                            Она не ждёт подходящего момента — она создаёт его сама. Её история строится на доверии,
+                            риске и стремлении изменить правила игры.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="char-card tilt-card reveal">
+                    <div class="char-visual visual-jason">
+                        <span class="char-index">02</span>
+                    </div>
+                    <div class="char-body">
+                        <h3>Jason</h3>
+                        <p class="char-role" data-i18n="jason_role">Характер · Хладнокровие</p>
+                        <p data-i18n="jason_desc">
+                            Спокойный и наблюдательный напарник, для которого важен не только успех, но и верность тем,
+                            кто идёт рядом в самые трудные дни.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Регионы -->
+    <section id="regions" class="section section-dark">
+        <div class="container">
+            <div class="section-header-center reveal">
+                <p class="section-label label-gold" data-i18n="regions_label">03 / География</p>
+                <h2 class="section-heading light-text" data-i18n="regions_title">Четыре лица Леониды</h2>
+            </div>
+
+            <div class="regions-grid">
+                <div class="region-card tilt-card reveal">
+                    <div class="region-top tone-coral"></div>
+                    <div class="region-content">
+                        <span class="region-tag" data-i18n="r1_tag">Мегаполис</span>
+                        <h3>Vice City</h3>
+                        <p data-i18n="r1_desc">Белоснежные отели в стиле ар-деко, пальмовые бульвары и шумная набережная
+                            с утренними пробежками.</p>
+                    </div>
+                </div>
+
+                <div class="region-card tilt-card reveal">
+                    <div class="region-top tone-sage"></div>
+                    <div class="region-content">
+                        <span class="region-tag" data-i18n="r2_tag">Заповедник</span>
+                        <h3>Grassrivers</h3>
+                        <p data-i18n="r2_desc">Туманные рассветы над болотами, деревянные пирсы, аэролодки и нетронутая
+                            природа юга.</p>
+                    </div>
+                </div>
+
+                <div class="region-card tilt-card reveal">
+                    <div class="region-top tone-ocean"></div>
+                    <div class="region-content">
+                        <span class="region-tag" data-i18n="r3_tag">Архипелаг</span>
+                        <h3>Leonida Keys</h3>
+                        <p data-i18n="r3_desc">Тёплый бриз, бирюзовые проливы и длинная цепь мостов, соединяющих тихие
+                            острова.</p>
+                    </div>
+                </div>
+
+                <div class="region-card tilt-card reveal">
+                    <div class="region-top tone-amber"></div>
+                    <div class="region-content">
+                        <span class="region-tag" data-i18n="r4_tag">Пригород</span>
+                        <h3>Port Gellhorn</h3>
+                        <p data-i18n="r4_desc">Провинциальное спокойствие, старые мотели, придорожные кафе и закаты над
+                            заливом.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Атмосфера и особенности (горизонтальные блоки) -->
+    <section id="atmosphere" class="section section-light">
+        <div class="container">
+            <div class="section-header-left reveal">
+                <p class="section-label" data-i18n="atmo_label">04 / Погружение</p>
+                <h2 class="section-heading" data-i18n="atmo_title">Живой мир в деталях</h2>
+            </div>
+
+            <div class="feature-rows">
+                <div class="feature-row reveal">
+                    <div class="feature-num">01</div>
+                    <div class="feature-info">
+                        <h3 data-i18n="f1_title">Естественный свет и погода</h3>
+                        <p data-i18n="f1_desc">Тёплые утренние лучи сквозь жалюзи, тяжёлые тропические тучи и
+                            реалистичные отражения мокрого асфальта после дождя.</p>
+                    </div>
+                </div>
+
+                <div class="feature-row reveal">
+                    <div class="feature-num">02</div>
+                    <div class="feature-info">
+                        <h3 data-i18n="f2_title">Жизнь улиц и ритм города</h3>
+                        <p data-i18n="f2_desc">У каждого района свой темп: утренние рынки, дневные пробки, вечерние
+                            прогулки у воды и живые диалоги прохожих.</p>
+                    </div>
+                </div>
+
+                <div class="feature-row reveal">
+                    <div class="feature-num">03</div>
+                    <div class="feature-info">
+                        <h3 data-i18n="f3_title">Транспорт и простор</h3>
+                        <p data-i18n="f3_desc">От классических кабриолетов до прогулочных катеров и гидросамолётов —
+                            каждое средство передвижения ощущается по-своему.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Хронология -->
+    <section id="timeline" class="section section-sand">
+        <div class="container">
+            <div class="section-header-center reveal">
+                <p class="section-label" data-i18n="time_label">05 / Путь серии</p>
+                <h2 class="section-heading" data-i18n="time_title">От классики к современности</h2>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <span class="timeline-year">2002</span>
+                    <h3 data-i18n="t1_title">Vice City</h3>
+                    <p data-i18n="t1_desc">Рождение легендарного прибрежного города и эпохи 80-х.</p>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <span class="timeline-year">2013</span>
+                    <h3 data-i18n="t2_title">Grand Theft Auto V</h3>
+                    <p data-i18n="t2_desc">Три героя и новый стандарт открытых миров на целое поколение.</p>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <span class="timeline-year">2026</span>
+                    <h3 data-i18n="t3_title">Grand Theft Auto VI</h3>
+                    <p data-i18n="t3_desc">Возвращение в солнечный Вайс-Сити и просторы штата Леонида.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Цитата-финал -->
+    <section class="quote-section">
+        <div class="container reveal">
+            <blockquote data-i18n="quote_text">
+                «В этом городе каждый закат выглядит так, будто он создан специально для тех, кто готов начать сначала.»
+            </blockquote>
+            <span class="quote-author">— Bobur Kh.</span>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="brand">Bobur <span>VI</span></div>
+            <p data-i18n="footer_copy">Информационный фан-проект. Все права на бренд принадлежат их владельцам.</p>
+            <a href="#top" class="back-to-top" id="backToTop" aria-label="Наверх">↑</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
